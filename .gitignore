@@ -1,5 +1,6 @@
 # Local Netlify folder
 .netlify
+<<<<<<< HEAD
 
 # Node modules
 node_modules/
@@ -18,3 +19,5 @@ build/
 # OS files
 .DS_Store
 Thumbs.db
+=======
+>>>>>>> 2549d4f9 (chore: add dev-runner, fix dev script, reinstall deps, add README)
